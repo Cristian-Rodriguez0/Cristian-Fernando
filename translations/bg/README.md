@@ -1,8 +1,8 @@
 <!--
 CO_OP_TRANSLATOR_METADATA:
 {
-  "original_hash": "7332da4946897c5885e9ca5bc24de96b",
-  "translation_date": "2025-09-06T11:10:17+00:00",
+  "original_hash": "627a9124f5f45e7bcea41a96e07f563a",
+  "translation_date": "2025-09-18T15:25:40+00:00",
   "source_file": "README.md",
   "language_code": "bg"
 }
@@ -29,7 +29,11 @@ Azure Cloud Advocates в Microsoft с удоволствие предлагат 
 **Ако желаете да добавите допълнителни преводи, списъкът с поддържани езици е [тук](https://github.com/Azure/co-op-translator/blob/main/getting_started/supported-languages.md)**
 
 #### Присъединете се към нашата общност 
-[![Azure AI Discord](https://dcbadge.limes.pink/api/server/kzRShWzttr)](https://discord.gg/kzRShWzttr)
+[![Azure AI Discord](https://dcbadge.limes.pink/api/server/kzRShWzttr)](https://aka.ms/ds4beginners/discord)
+
+Имаме текуща серия за учене с AI в Discord, научете повече и се присъединете към нас на [Learn with AI Series](https://aka.ms/learnwithai/discord) от 18 - 25 септември, 2025. Ще получите съвети и трикове за използване на GitHub Copilot за наука за данни.
+
+![Learn with AI series](../../translated_images/4.8a9fb6b250e72257fcf21663c1d5e5d090f1a1bdc67577fc915c50f28e9e5ec2.bg.jpg)
 
 # Студент ли сте?
 
@@ -42,7 +46,7 @@ Azure Cloud Advocates в Microsoft с удоволствие предлагат 
 
 > **Учители**: включили сме [някои предложения](for-teachers.md) за това как да използвате тази учебна програма. Ще се радваме на вашата обратна връзка [в нашия форум за дискусии](https://github.com/microsoft/Data-Science-For-Beginners/discussions)!
 
-> **[Студенти](https://aka.ms/student-page)**: за да използвате тази учебна програма самостоятелно, клонирайте цялото хранилище и изпълнете упражненията самостоятелно, започвайки с тест преди лекцията. След това прочетете лекцията и изпълнете останалите дейности. Опитайте се да създадете проектите, като разбирате уроците, вместо да копирате кода на решенията; въпреки това, този код е наличен в папките /solutions във всеки урок, ориентиран към проект. Друга идея е да създадете учебна група с приятели и да преминете през съдържанието заедно. За допълнително обучение препоръчваме [Microsoft Learn](https://docs.microsoft.com/en-us/users/jenlooper-2911/collections/qprpajyoy3x0g7?WT.mc_id=academic-77958-bethanycheum).
+> **[Студенти](https://aka.ms/student-page)**: за да използвате тази учебна програма самостоятелно, клонирайте цялото хранилище и изпълнете упражненията самостоятелно, започвайки с тест преди лекцията. След това прочетете лекцията и завършете останалите дейности. Опитайте се да създадете проектите, като разбирате уроците, вместо да копирате кода на решенията; въпреки това, този код е наличен в папките /solutions във всеки урок, базиран на проект. Друга идея е да сформирате учебна група с приятели и да преминете през съдържанието заедно. За допълнително обучение препоръчваме [Microsoft Learn](https://docs.microsoft.com/en-us/users/jenlooper-2911/collections/qprpajyoy3x0g7?WT.mc_id=academic-77958-bethanycheum).
 
 ## Запознайте се с екипа
 
@@ -54,10 +58,10 @@ Azure Cloud Advocates в Microsoft с удоволствие предлагат 
 
 ## Педагогика
 
-При изграждането на тази учебна програма избрахме два педагогически принципа: да бъде базирана на проекти и да включва чести тестове. До края на тази серия студентите ще са научили основни принципи на науката за данни, включително етични концепции, подготовка на данни, различни начини за работа с данни, визуализация на данни, анализ на данни, реални приложения на науката за данни и други.
+При изграждането на тази учебна програма избрахме два педагогически принципа: да гарантираме, че тя е базирана на проекти и че включва чести тестове. До края на тази серия студентите ще са научили основни принципи на науката за данни, включително етични концепции, подготовка на данни, различни начини за работа с данни, визуализация на данни, анализ на данни, реални приложения на науката за данни и други.
 
-Освен това, тест с нисък риск преди урока насочва вниманието на студента към изучаването на дадена тема, докато втори тест след урока осигурява допълнително задържане на информацията. Тази учебна програма е проектирана да бъде гъвкава и забавна и може да се използва изцяло или частично. Проектите започват с малки задачи и стават все по-сложни до края на 10-седмичния цикъл.
-Намерете нашите [Правила за поведение](CODE_OF_CONDUCT.md), [Принос](CONTRIBUTING.md), [Насоки за превод](TRANSLATIONS.md). Очакваме с нетърпение вашата конструктивна обратна връзка!
+Освен това, тест с нисък риск преди урока насочва вниманието на студента към изучаването на дадена тема, докато втори тест след урока гарантира по-добро запаметяване. Тази учебна програма е проектирана да бъде гъвкава и забавна и може да се използва изцяло или частично. Проектите започват с малки задачи и стават все по-сложни до края на 10-седмичния цикъл.
+Намерете нашия [Кодекс за поведение](CODE_OF_CONDUCT.md), [Принос](CONTRIBUTING.md), [Насоки за превод](TRANSLATIONS.md). Очакваме с нетърпение вашата конструктивна обратна връзка!
 ## Всяка лекция включва:
 
 - По избор: скица
@@ -68,14 +72,14 @@ Azure Cloud Advocates в Microsoft с удоволствие предлагат 
 - Проверка на знанията
 - Предизвикателство
 - Допълнително четиво
-- Задача
+- Задание
 - [Въпросник след лекцията](https://ff-quizzes.netlify.app/en/)
 
 > **Бележка относно въпросниците**: Всички въпросници се намират в папката Quiz-App, общо 40 въпросника с по три въпроса всеки. Те са свързани с лекциите, но приложението за въпросници може да се стартира локално или да се разположи в Azure; следвайте инструкциите в папката `quiz-app`. Постепенно се локализират.
 
 ## Лекции
 
-|![Скица от @sketchthedocs https://sketchthedocs.dev](../../translated_images/00-Roadmap.4905d6567dff47532b9bfb8e0b8980fc6b0b1292eebb24181c1a9753b33bc0f5.bg.png)|
+|![ Скица от @sketchthedocs https://sketchthedocs.dev](../../translated_images/00-Roadmap.4905d6567dff47532b9bfb8e0b8980fc6b0b1292eebb24181c1a9753b33bc0f5.bg.png)|
 |:---:|
 | Наука за данни за начинаещи: Пътна карта - _Скица от [@nitya](https://twitter.com/nitya)_ |
 
@@ -99,7 +103,7 @@ Azure Cloud Advocates в Microsoft с удоволствие предлагат 
 | 16 | Комуникация | [Жизнен цикъл](4-Data-Science-Lifecycle/README.md) | Тази фаза от жизнения цикъл на науката за данни се фокусира върху представянето на прозренията от данните по начин, който улеснява разбирането от страна на вземащите решения. | [лекция](4-Data-Science-Lifecycle/16-communication/README.md) | [Jalen](https://twitter.com/JalenMcG) | | |
 | 17 | Наука за данни в облака | [Облачни данни](5-Data-Science-In-Cloud/README.md) | Тази серия от лекции представя науката за данни в облака и нейните предимства. | [лекция](5-Data-Science-In-Cloud/17-Introduction/README.md) | [Tiffany](https://twitter.com/TiffanySouterre) и [Maud](https://twitter.com/maudstweets) |
 | 18 | Наука за данни в облака | [Облачни данни](5-Data-Science-In-Cloud/README.md) | Обучение на модели с помощта на инструменти с нисък код. |[лекция](5-Data-Science-In-Cloud/18-Low-Code/README.md) | [Tiffany](https://twitter.com/TiffanySouterre) и [Maud](https://twitter.com/maudstweets) |
-| 19 | Наука за данни в облака | [Облачни данни](5-Data-Science-In-Cloud/README.md) | Разгръщане на модели с Azure Machine Learning Studio. | [лекция](5-Data-Science-In-Cloud/19-Azure/README.md)| [Tiffany](https://twitter.com/TiffanySouterre) и [Maud](https://twitter.com/maudstweets) |
+| 19 | Наука за данни в облака | [Облачни данни](5-Data-Science-In-Cloud/README.md) | Разполагане на модели с Azure Machine Learning Studio. | [лекция](5-Data-Science-In-Cloud/19-Azure/README.md)| [Tiffany](https://twitter.com/TiffanySouterre) и [Maud](https://twitter.com/maudstweets) |
 | 20 | Наука за данни в реалния свят | [В реалния свят](6-Data-Science-In-Wild/README.md) | Проекти, базирани на науката за данни, в реалния свят. | [лекция](6-Data-Science-In-Wild/20-Real-World-Examples/README.md) | [Nitya](https://twitter.com/nitya) |
 
 ## GitHub Codespaces
@@ -114,11 +118,11 @@ Azure Cloud Advocates в Microsoft с удоволствие предлагат 
 
 1. Ако за първи път използвате контейнер за разработка, уверете се, че вашата система отговаря на предварителните изисквания (например, инсталиран Docker) в [документацията за започване](https://code.visualstudio.com/docs/devcontainers/containers#_getting-started).
 
-За да използвате това хранилище, можете да го отворите в изолиран Docker обем:
+За да използвате това хранилище, можете или да го отворите в изолиран Docker обем:
 
-**Бележка**: В основата си това ще използва командата Remote-Containers: **Clone Repository in Container Volume...**, за да клонира изходния код в Docker обем вместо в локалната файлова система. [Обемите](https://docs.docker.com/storage/volumes/) са предпочитаният механизъм за запазване на данни в контейнера.
+**Бележка**: В основата си, това ще използва командата Remote-Containers: **Clone Repository in Container Volume...**, за да клонира изходния код в Docker обем вместо в локалната файлова система. [Обемите](https://docs.docker.com/storage/volumes/) са предпочитаният механизъм за запазване на данни в контейнера.
 
-Или да го отворите локално клонирано или изтеглено копие на хранилището:
+Или да отворите локално клонирана или изтеглена версия на хранилището:
 
 - Клонирайте това хранилище на вашата локална файлова система.
 - Натиснете F1 и изберете командата **Remote-Containers: Open Folder in Container...**.
@@ -126,7 +130,7 @@ Azure Cloud Advocates в Microsoft с удоволствие предлагат 
 
 ## Офлайн достъп
 
-Можете да стартирате тази документация офлайн, използвайки [Docsify](https://docsify.js.org/#/). Форкнете това хранилище, [инсталирайте Docsify](https://docsify.js.org/#/quickstart) на вашия локален компютър, след това в основната папка на това хранилище въведете `docsify serve`. Уебсайтът ще бъде достъпен на порт 3000 на вашия localhost: `localhost:3000`.
+Можете да стартирате тази документация офлайн, използвайки [Docsify](https://docsify.js.org/#/). Форкнете това хранилище, [инсталирайте Docsify](https://docsify.js.org/#/quickstart) на вашия локален компютър, след това в основната папка на това хранилище, въведете `docsify serve`. Уебсайтът ще бъде достъпен на порт 3000 на вашия localhost: `localhost:3000`.
 
 > Бележка: тетрадките няма да се визуализират чрез Docsify, така че когато трябва да стартирате тетрадка, направете го отделно в VS Code, използвайки Python kernel.
 
@@ -134,14 +138,14 @@ Azure Cloud Advocates в Microsoft с удоволствие предлагат 
 
 Нашият екип създава и други учебни програми! Вижте:
 
-- [Generative AI за начинаещи](https://aka.ms/genai-beginners)
-- [Generative AI за начинаещи .NET](https://github.com/microsoft/Generative-AI-for-beginners-dotnet)
-- [Generative AI с JavaScript](https://github.com/microsoft/generative-ai-with-javascript)
-- [Generative AI с Java](https://aka.ms/genaijava)
+- [Генеративен AI за начинаещи](https://aka.ms/genai-beginners)
+- [Генеративен AI за начинаещи .NET](https://github.com/microsoft/Generative-AI-for-beginners-dotnet)
+- [Генеративен AI с JavaScript](https://github.com/microsoft/generative-ai-with-javascript)
+- [Генеративен AI с Java](https://aka.ms/genaijava)
 - [AI за начинаещи](https://aka.ms/ai-beginners)
 - [Наука за данни за начинаещи](https://aka.ms/datascience-beginners)
 - [Bash за начинаещи](https://github.com/microsoft/bash-for-beginners)
-- [ML за начинаещи](https://aka.ms/ml-beginners)
+- [Машинно обучение за начинаещи](https://aka.ms/ml-beginners)
 - [Киберсигурност за начинаещи](https://github.com/microsoft/Security-101) 
 - [Уеб разработка за начинаещи](https://aka.ms/webdev-beginners)
 - [IoT за начинаещи](https://aka.ms/iot-beginners)
@@ -150,7 +154,7 @@ Azure Cloud Advocates в Microsoft с удоволствие предлагат 
 - [Овладяване на GitHub Copilot за AI програмиране в двойка](https://aka.ms/GitHubCopilotAI)
 - [XR разработка за начинаещи](https://github.com/microsoft/xr-development-for-beginners)
 - [Овладяване на GitHub Copilot за C#/.NET разработчици](https://github.com/microsoft/mastering-github-copilot-for-dotnet-csharp-developers)
-- [Изберете своето приключение с Copilot](https://github.com/microsoft/CopilotAdventures)
+- [Изберете своето собствено приключение с Copilot](https://github.com/microsoft/CopilotAdventures)
 
 ---
 
